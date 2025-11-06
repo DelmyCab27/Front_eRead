@@ -1,0 +1,1 @@
+export const API_BASE = 'https://81a6f8aa2f34.ngrok-free.app/api';

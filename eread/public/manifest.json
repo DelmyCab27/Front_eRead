@@ -1,0 +1,15 @@
+{
+  "short_name": "eRead Library",
+  "name": "eRead Digital Library - Sistema de Gestión Bibliotecaria",
+  "icons": [
+    {
+      "src": "logoo.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
